@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonction-example-1</title>
+  </head>
+  <body>
+    <p>Syntaxe for Arroun Functions :
+        const name = () => {
+          // code
+        };
+    </p>
+    <script>
+      // Named fonctions examples
+      function calculate(){
+        const birthday = 1998;
+        const age = 2026 - 1998;
+        console.log(age);
+      }
+      calculate();  // calling the function
+      function checkConnection(){
+        console.log("User connected");
+      }
+      checkConnection();
+      function displayPrice(){
+        const price = 50;
+        console.log("Price: " + price + " USD");
+      }
+      displayPrice();
+      function paymentAlert(){
+        console.log("Payement required!");
+      }
+      paymentAlert();
+      //Return & Parameters
+      function calculateVat(price){
+        return price * 0.10;
+      }
+      console.log(calculateVat(50));
+      function fullName(firstName,lastName){
+        return firstName + " " + lastName;
+      }
+      console.log(fullName("Daniel","shama"));
+      function isadult(age){
+        return age >= 18; // will return a boolean value because of the comparison operators
+      }
+      console.log(isadult(18));
+      function convertUSD(amount){
+        return amount * 2200 + " Fc";
+      }
+      console.log(convertUSD(10));
+      //Arrow function example
+      const hello = ()=>{
+        console.log("hi!");
+      }
+      hello()
+      //Short arrow function
+      const whatsYourName = () => console.log("My name is Daniel");
+      whatsYourName();
+      //Ultra short Arrow function with one parameter "name"
+     const userName = name => `My name is ${name}`;
+     let currentUser = "Shamaboy";
+     console.log( userName(currentUser));
+     // Return an array
+
+     let prices = [100, 200, 300, 400, 500 ,600, 700];
+     let pricestax = prices.map(price => price * 0.10);
+     console.log(pricestax);
+
+     function concatenateStrings(firstName,lastName){
+      return firstName + " " + lastName;
+     }
+     const result = concatenateStrings("Daniel","Paul");
+     console.log(result);
+
+    // Arrow function exercise
+    const tripleNumber = (number) =>{
+     return number * 3
+    }
+    const output = tripleNumber(7);
+    console.log(output);
+    </script>
+  </body>
+</html>
